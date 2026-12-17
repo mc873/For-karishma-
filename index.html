@@ -29,7 +29,7 @@ section{padding:70px 20px}.wrap{max-width:900px;margin:auto}.section-tag{text-al
 .hidden{display:none}.reveal{animation:appear .8s ease both}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}#surprise{scroll-margin-top:20px}
 .confetti{position:fixed;top:-15px;width:9px;height:14px;z-index:10;pointer-events:none;animation:fall 3.2s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
 .love-popup{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:22px;background:rgba(28,10,25,.78);overflow:hidden}
-.love-popup.hidden{display:none}.fireworks-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.love-popup.hidden{display:none}.fireworks-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
 .love-popup-card{position:relative;z-index:1;width:min(92vw,440px);padding:48px 24px 34px;text-align:center;border:1px solid #ffe0ea;border-radius:28px;background:linear-gradient(145deg,#fff8fb,#ffe8f0);box-shadow:0 20px 80px #ffb6d055;animation:popupIn .55s cubic-bezier(.2,.8,.2,1) both}
 .love-popup-card .popup-heart{font-size:45px;animation:beat 1.2s infinite}.love-popup-card h2{font:700 clamp(2.4rem,10vw,3.5rem)/1.1 'Playfair Display',serif;color:#a63862;margin:15px 0}.love-popup-card p{color:#805268;font-size:16px;line-height:1.7;margin:0 0 24px}
 @keyframes popupIn{from{opacity:0;transform:scale(.78) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
